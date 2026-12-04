@@ -1,0 +1,5 @@
+NORTHBRIDGE API WORKS — SYNTHETIC INCIDENT REPORT
+Deviation reference: DEV-2026-038
+Product: Zorvantine HCl. Batch: ZV-2610-22. Equipment: Tray dryer DR-12.
+The final API result for methanol was 3,400 ppm against a specification of NMT 3,000 ppm (ICH Q3C Option 1 limit). The report says the vacuum-pump oil leak was found after the dryer cycle. The tray load was above the validated load. Loss-on-drying (LOD) in-process control passed while the gas-chromatography (GC) result failed.
+QA placed the batch on hold. Re-drying would be reprocessing and requires assessment under the approved procedure. Vacuum log, dryer load record, pump maintenance record, GC raw data, and the recent-batch solvent trend are not attached. Product impact and validation state are under investigation.

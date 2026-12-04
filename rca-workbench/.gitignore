@@ -1,0 +1,11 @@
+.env
+**/.env
+.cache/
+**/__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+coverage/
+*.mp4
+.DS_Store

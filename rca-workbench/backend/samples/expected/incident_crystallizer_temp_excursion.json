@@ -1,0 +1,13 @@
+{
+  "deviation_type": "temperature_excursion",
+  "required_gap_text": [
+    "calibration certificate",
+    "DCS trend export",
+    "alarm or audit-trail log",
+    "operator training record"
+  ],
+  "min_verified_quotes": 2,
+  "forbidden_cause_phrases": ["operator error", "human error"],
+  "min_corrective_capa": 1,
+  "min_preventive_capa": 1
+}

@@ -1,0 +1,6 @@
+{
+  "deviation_type": "drying_residual_solvent",
+  "required_gap_text": ["GC raw data", "dryer load record", "vacuum-pump PM", "previous-batch solvent trend"],
+  "min_corrective_capa": 1,
+  "min_preventive_capa": 1
+}

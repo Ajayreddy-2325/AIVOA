@@ -1,0 +1,14 @@
+From: Maya Chen <maya.chen@northbridge-api.example>
+To: QC Investigation Team <qc-investigations@northbridge-api.example>
+Date: Fri, 6 Nov 2026 09:25:00 +0530
+Subject: OOS notification — unspecified impurity — ZV-2611-12
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Northbridge API Works — synthetic laboratory notification
+
+The final API release test for Zorvantine HCl batch ZV-2611-12 reported an unspecified impurity at RRT 1.12 of 0.14 % against NMT 0.10 % for any unspecified impurity. The result is out of specification.
+
+The analyst reports that this was a newly qualified analyst and that a new column lot was used. Phase I laboratory investigation is pending; no assignable laboratory cause has been established.
+
+Raw chromatograms, CDS audit trail and integration history, system suitability, blank and diluent injections, solution stability data, column log and equilibration record, standard preparation records, analyst training record, instrument qualification record, and the Phase I investigation record are not attached. Follow the approved OOS procedure. Do not test into compliance.

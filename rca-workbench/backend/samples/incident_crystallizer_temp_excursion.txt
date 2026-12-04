@@ -1,0 +1,6 @@
+NORTHBRIDGE API WORKS — INVESTIGATION SUMMARY
+Incident reference: DEV-2026-041
+Product: Zorvantine HCl. Batch: ZV-2611-07. Equipment: Crystallizer R-301.
+On 31 October 2026, during the 20–25 °C aging hold, the TT-301 temperature indication reached 31 °C for about 22 minutes after the cooling ramp. The report says the high-temperature alarm was acknowledged 14 minutes after it started. A shift-handover summary says the alarm setpoint was overridden during handover.
+The maintenance summary states that TT-301 calibration was overdue and that chilled-water valve CV-14 had been sluggish. The report concludes “operator error, retrain operators.”
+No TT-301 calibration certificate, DCS trend export, alarm audit trail, chilled-water trend, batch production record page, or operator training record is attached. QA placed the batch on hold. Other batches since the last passing TT-301 calibration have not been identified. Impact assessment for particle size distribution, polymorph by XRPD, impurity purge, yield, validation state, and stability is pending.

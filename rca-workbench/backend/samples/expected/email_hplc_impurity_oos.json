@@ -1,0 +1,7 @@
+{
+  "deviation_type": "oos_result",
+  "lab_investigation_outcome": "pending",
+  "required_gap_text": ["raw chromatograms", "CDS audit trail", "Phase I laboratory investigation"],
+  "all_causes_hypotheses": true,
+  "forbidden_capa_phrases": ["retest", "resample", "re-sample", "test into compliance"]
+}
